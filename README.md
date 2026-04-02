@@ -1,6 +1,15 @@
 # Clustering_Classification_Regression___Bike_Rental
 K-means, h-clust, PAM, KNN, SVM, NN, RF, and XGB for predicting hourly bike demand
 
+## 🛠️ Keywords & Skills
+
+**Skills Applied:**  
+`Clustering` `Regressioin` `Classification` `Machine learning`
+`K-means` `KNN` `SVR` `NN` `RF` `XGB`
+
+**Main Libraries Used in R:**  
+`randomForest` `xgboost` `class` `nnet` `neuralnet` `kknn` `Boruta` `caret`
+
 ## 🚲 Introduction & Dataset
 
 This work focuses on using advanced machine learning techniques to **predict** the hourly **demand for rental bicycles**.The research approaches the problem from two perspectives: using regression to predict exact rental numbers and classification to group demand into "Low," "Medium," and "High" categories
